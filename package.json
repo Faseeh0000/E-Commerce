@@ -1,0 +1,43 @@
+{
+  "name": "ecom-backend",
+  "version": "1.0.0",
+  "description": "E-commerce REST API with JWT auth, Stripe payments, and Agenda jobs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed": "node src/scripts/seed.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "express",
+    "mongodb",
+    "stripe"
+  ],
+  "author": "",
+  "type": "module",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1086.0",
+    "agenda": "^5.0.0",
+    "aws": "^0.0.3-2",
+    "aws-sdk": "^2.1693.0",
+    "bcryptjs": "^2.4.3",
+    "cli": "^1.0.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.3",
+    "morgan": "^1.10.0",
+    "multer": "^2.2.0",
+    "multer-s3": "^3.0.1",
+    "nodemailer": "^9.0.3",
+    "nodemon": "^3.1.14",
+    "stripe": "^17.5.0",
+    "uuid": "^14.0.1"
+  }
+}
