@@ -1,6 +1,6 @@
 # E-Commerce Backend API
 
-Production-ready REST API for an e-commerce store with customer and admin panels.
+, features a production-ready E-Commerce Backend API designed to power robust online marketplace ecosystems through secure RESTful endpoints. Engineered on a modern Node.js and Express architecture alongside MongoDB Atlas, the platform offers a sophisticated dual-panel operational framework that seamlessly separates client storefront interactions from administrative workflows. The backend incorporates JSON Web Token (JWT) authorization for role-based access control, integrated Stripe payment processing, automated Agenda background workers—handling dynamic promotional discounts, order cancellations, and abandoned cart retention—and Nodemailer transactional messaging. From persistent shopping cart management and product reviews to high-level administrative analytics and inventory controls, this comprehensive application delivers scalable, enterprise-grade infrastructure built for seamless web application deployment
 
 ## Stack
 
